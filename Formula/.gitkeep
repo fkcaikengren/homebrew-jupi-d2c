@@ -1,0 +1,2 @@
+# 占位文件，保证 Formula/ 目录存在。
+# 首次发布后，GoReleaser 会在此目录生成 jupi-d2c.rb。
